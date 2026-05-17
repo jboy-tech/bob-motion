@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bob Motion</title>
+
+  <style>
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+      overflow: hidden;
+    }
+
+    .rope {
+      width: 4px;
+      height: 200px;
+      background: white;
+      position: relative;
+      transform-origin: top center;
+      animation: swing 2s infinite ease-in-out;
+    }
+
+    .bob {
+      width: 40px;
+      height: 40px;
+      background: red;
+      border-radius: 50%;
+      position: absolute;
+      bottom: -20px;
+      left: -18px;
+    }
+
+    @keyframes swing {
+
+      0% {
+        transform: rotate(-30deg);
+      }
+
+      50% {
+        transform: rotate(30deg);
+      }
+
+      100% {
+        transform: rotate(-30deg);
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="rope">
+    <div class="bob"></div>
+  </div>
+
+</body>
+  </html>
